@@ -2,6 +2,15 @@
 
 Changelog of rimfrost-regel-rtf-maskinell-subprocess.
 
+## 1.2.1 (2026-12-04)
+
+### Bug Fixes
+
+-  Bump dependencies ([5cc0b](https://github.com/Forsakringskassan/rimfrost-regel-rtf-maskinell-subprocess/commit/5cc0bd884a6e381) Lars Persson)  
+
+### Dependency updates
+
+- update forsakringskassan/.github digest to 1c8b290 ([754cb](https://github.com/Forsakringskassan/rimfrost-regel-rtf-maskinell-subprocess/commit/754cb66242af0e4) renovate[bot])  
 ## 1.2.0 (2026-11-27)
 
 ### Features
