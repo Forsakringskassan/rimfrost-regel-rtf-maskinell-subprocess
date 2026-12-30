@@ -2,6 +2,15 @@
 
 Changelog of rimfrost-regel-rtf-maskinell-subprocess.
 
+## 1.3.0 (2026-12-29)
+
+### Features
+
+-  lägg till dep-check workflow för interna beroenden ([0433f](https://github.com/Forsakringskassan/rimfrost-regel-rtf-maskinell-subprocess/commit/0433f121fede386) Ulf Slunga)  
+
+### Dependency updates
+
+- update forsakringskassan/.github digest to 28e041c ([28be6](https://github.com/Forsakringskassan/rimfrost-regel-rtf-maskinell-subprocess/commit/28be696b02fc747) renovate[bot])  
 ## 1.2.1 (2026-12-04)
 
 ### Bug Fixes
