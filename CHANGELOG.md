@@ -2,6 +2,12 @@
 
 Changelog of rimfrost-regel-rtf-maskinell-subprocess.
 
+## 1.3.1 (2026-12-30)
+
+### Bug Fixes
+
+-  bump rimfrost-framework-process to 2.3.0 ([e00a7](https://github.com/Forsakringskassan/rimfrost-regel-rtf-maskinell-subprocess/commit/e00a7eb147992da) Ulf Slunga)  
+
 ## 1.3.0 (2026-12-29)
 
 ### Features
